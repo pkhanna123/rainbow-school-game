@@ -1,0 +1,21 @@
+// Retargets CC0 KayKit clips (Kay Lousberg) onto the game's 11-bone school-kid skeleton.
+import fs from 'fs';import * as T from 'three';
+const b=fs.readFileSync(new URL('./Rogue.glb',import.meta.url)),l=b.readUInt32LE(12),j=JSON.parse(b.slice(20,20+l)),bin=b.slice(28+l);
+const acc=i=>{const a=j.accessors[i],v=j.bufferViews[a.bufferView],n={SCALAR:1,VEC3:3,VEC4:4}[a.type];const o=(v.byteOffset||0)+(a.byteOffset||0);return Float32Array.from({length:a.count*n},(_,k)=>bin.readFloatLE(o+k*4))};
+const nm={};j.nodes.forEach((n,i)=>nm[n.name]=i);const par={};j.nodes.forEach((n,i)=>(n.children||[]).forEach(c=>par[c]=i));
+const MAP=['hips','chest','head','upperarm.l','lowerarm.l','upperarm.r','lowerarm.r','upperleg.l','lowerleg.l','upperleg.r','lowerleg.r'],CH=[,,,'lowerarm.l','wrist.l','lowerarm.r','wrist.r','lowerleg.l','foot.l','lowerleg.r','foot.r'];
+const PAR=[-1,0,1,1,3,1,5,0,7,0,9],BP=[[0,.56,0],[0,.62,0],[0,.9,0],[.135,.845,0],[.15,.69,0],[-.135,.845,0],[-.15,.69,0],[.062,.55,0],[.062,.3,0],[-.062,.55,0],[-.062,.3,0]];
+function pose(name,t){const an=j.animations.find(a=>a.name==name),L={};for(const c of an.channels){const s=an.samplers[c.sampler],ti=s._t??=acc(s.input),v=s._v??=acc(s.output),n=c.target.path=='rotation'?4:3;let k=0;while(k<ti.length-2&&ti[k+1]<t)k++;const f=ti.length<2?0:Math.min(1,Math.max(0,(t-ti[k])/(ti[k+1]-ti[k]||1))),A=v.slice(k*n,k*n+n),B=ti.length<2?A:v.slice(k*n+n,k*n+2*n);(L[c.target.node]??={})[c.target.path]=n==4?new T.Quaternion(...A).slerp(new T.Quaternion(...B),s.interpolation=='STEP'?0:f):new T.Vector3(...A).lerp(new T.Vector3(...B),f)}
+ const W={};const w=i=>{if(W[i])return W[i];const n=j.nodes[i],q=L[i]?.rotation??new T.Quaternion(...(n.rotation||[0,0,0,1])),p=L[i]?.translation??new T.Vector3(...(n.translation||[0,0,0]));if(par[i]===undefined)return W[i]={q:q.clone(),p:p.clone()};const P=w(par[i]);return W[i]={q:P.q.clone().multiply(q),p:p.clone().applyQuaternion(P.q).add(P.p)}};return n=>w(nm[n])}
+const dur=n=>Math.max(...j.animations.find(a=>a.name==n).samplers.map(s=>j.accessors[s.input].max[0]));
+const rest=pose('T-Pose',0);const A=MAP.map((m,i)=>i<3?new T.Quaternion():new T.Quaternion().setFromUnitVectors(new T.Vector3(0,-1,0),rest(CH[i]).p.clone().sub(rest(m).p).normalize()));
+const LIST={Idle:'g',Unarmed_Idle:'g',Walking_A:'g',Walking_C:'g',Running_A:'r',Sit_Chair_Idle:'s',Throw:'g',PickUp:'g',Cheer:'c',Hit_A:'g',Hit_B:'g',Death_A:'l',Lie_StandUp:'l',Unarmed_Melee_Attack_Kick:'g',Unarmed_Melee_Attack_Punch_A:'g','1H_Melee_Attack_Slice_Horizontal':'g','2H_Melee_Attack_Slice':'g',Use_Item:'g',Interact:'g',Jump_Idle:'r',Sit_Floor_Idle:'l',Spellcast_Long:'g'};
+const FPS=24,out={};for(const [n,mode] of Object.entries(LIST)){const d=dur(n),N=Math.max(2,Math.round(d*FPS)+1),Q=[],H=[],ft=[];for(let f=0;f<N;f++){const g=pose(n,d*f/(N-1)),W=MAP.map((m,i)=>g(m).q.clone().multiply(rest(m).q.clone().invert()).multiply(A[i]));
+  const loc=W.map((q,i)=>PAR[i]<0?q.clone():W[PAR[i]].clone().invert().multiply(q));loc.forEach(q=>Q.push(...[q.x,q.y,q.z,q.w].map(v=>Math.round(v*32000))));
+  // forward kinematics on our proportions so the soles meet the ground
+  const P=[];BP.forEach((p,i)=>{if(PAR[i]<0)P[i]=new T.Vector3();else{const o=new T.Vector3(...p).sub(new T.Vector3(...BP[PAR[i]]));P[i]=o.applyQuaternion(W[PAR[i]]).add(P[PAR[i]])}});
+  const foot=i=>[[0,-.3,-.03],[0,-.3,.09]].map(o=>new T.Vector3(...o).applyQuaternion(W[i]).add(P[i]));const F=[foot(8),foot(10)],lo=Math.min(...F.flat().map(v=>v.y));const srcH=(g('hips').p.y-rest('hips').p.y)*1.05;
+  let h=-lo-.56;if(mode=='r'||mode=='c')h=Math.max(h,srcH-.0);if(mode=='s')h=-.17;if(mode=='l')h=Math.max(g('hips').p.y*1.05+.02-.45-.02,-.45);H.push(+h.toFixed(4));ft.push(F.map(q=>({y:Math.min(q[0].y,q[1].y)-lo,z:(q[0].z+q[1].z)/2})))}
+ let v=0,c=0;for(let f=1;f<N;f++)for(const s of [0,1])if(ft[f][s].y<.012&&ft[f-1][s].y<.012){const q=(ft[f-1][s].z-ft[f][s].z)*(N-1)/d;if(q>0){v+=q;c++}}
+ out[n]={n:N,d:+d.toFixed(3),v:+(c?v/c:0).toFixed(2),h:H,q:Buffer.from(Int16Array.from(Q).buffer).toString('base64')};console.log(n,d.toFixed(2),N,'stride',out[n].v,'hip',Math.min(...H),Math.max(...H))}
+fs.writeFileSync(new URL('../src/anims.json',import.meta.url),JSON.stringify(out));

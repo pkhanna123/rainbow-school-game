@@ -1,0 +1,1342 @@
+{
+ "quiz": {
+  "english": [
+   {
+    "q": "What is the plural of 'mouse'?",
+    "o": [
+     "mouses",
+     "mices",
+     "mice",
+     "mousees"
+    ],
+    "a": 2,
+    "why": "Mouse is an irregular noun, so its plural changes to mice."
+   },
+   {
+    "q": "Which word is the opposite of 'heavy'?",
+    "o": [
+     "light",
+     "big",
+     "dark",
+     "loud"
+    ],
+    "a": 0,
+    "why": "Something that is not heavy is easy to lift, so it is light."
+   },
+   {
+    "q": "Fill in the blank: I ate ___ orange at tiffin time.",
+    "o": [
+     "a",
+     "an",
+     "two",
+     "on"
+    ],
+    "a": 1,
+    "why": "Orange starts with the vowel sound 'o', so we use 'an'."
+   },
+   {
+    "q": "Which word is a doing word (verb)?",
+    "o": [
+     "blue",
+     "table",
+     "happy",
+     "jump"
+    ],
+    "a": 3,
+    "why": "Jump is an action we can do, so it is a verb."
+   },
+   {
+    "q": "Which word rhymes with 'boat'?",
+    "o": [
+     "coat",
+     "boot",
+     "book",
+     "ball"
+    ],
+    "a": 0,
+    "why": "Boat and coat end with the same sound."
+   },
+   {
+    "q": "Find the describing word (adjective): The red apple is sweet.",
+    "o": [
+     "apple",
+     "red",
+     "is",
+     "the"
+    ],
+    "a": 1,
+    "why": "Red tells us more about the colour of the apple."
+   },
+   {
+    "q": "What is the past tense of 'go'?",
+    "o": [
+     "goed",
+     "going",
+     "went",
+     "goes"
+    ],
+    "a": 2,
+    "why": "When talking about yesterday, 'go' changes to 'went'."
+   },
+   {
+    "q": "Which pronoun can we use for a girl?",
+    "o": [
+     "he",
+     "it",
+     "we",
+     "she"
+    ],
+    "a": 3,
+    "why": "We use 'she' when talking about one girl or woman."
+   },
+   {
+    "q": "Which punctuation mark ends a question?",
+    "o": [
+     "Full stop (.)",
+     "Question mark (?)",
+     "Comma (,)",
+     "Apostrophe (')"
+    ],
+    "a": 1,
+    "why": "Every asking sentence ends with a question mark."
+   },
+   {
+    "q": "What is the plural of 'child'?",
+    "o": [
+     "children",
+     "childs",
+     "childes",
+     "childrens"
+    ],
+    "a": 0,
+    "why": "Child does not take an 's'; its plural is children."
+   },
+   {
+    "q": "Which spelling is correct?",
+    "o": [
+     "freind",
+     "frend",
+     "friend",
+     "freand"
+    ],
+    "a": 2,
+    "why": "Remember the rule: 'i' comes before 'e' in friend."
+   },
+   {
+    "q": "Find the preposition: The cat is sleeping under the chair.",
+    "o": [
+     "cat",
+     "sleeping",
+     "chair",
+     "under"
+    ],
+    "a": 3,
+    "why": "Under tells us the exact position of the cat."
+   }
+  ],
+  "hindi": [
+   {
+    "q": "'दिन' का विलोम शब्द क्या है?",
+    "o": [
+     "सुबह",
+     "रात",
+     "दोपहर",
+     "शाम"
+    ],
+    "a": 1,
+    "why": "दिन का उल्टा अर्थ रात होता है।"
+   },
+   {
+    "q": "'लड़का' का बहुवचन क्या होगा?",
+    "o": [
+     "लड़के",
+     "लड़की",
+     "लड़कों",
+     "लड़काएं"
+    ],
+    "a": 0,
+    "why": "एक लड़का से अधिक होने पर हम लड़के कहते हैं।"
+   },
+   {
+    "q": "'सूरज' का समान अर्थ (पर्यायवाची) वाला शब्द कौन-सा है?",
+    "o": [
+     "चाँद",
+     "तारा",
+     "सूर्य",
+     "बादल"
+    ],
+    "a": 2,
+    "why": "सूरज को सूर्य भी कहा जाता है।"
+   },
+   {
+    "q": "इनमें से संज्ञा शब्द कौन-सा है?",
+    "o": [
+     "दौड़ना",
+     "वह",
+     "सुंदर",
+     "किताब"
+    ],
+    "a": 3,
+    "why": "किताब एक वस्तु का नाम है, इसलिए यह संज्ञा है।"
+   },
+   {
+    "q": "'राजा' का स्त्रीलिंग क्या है?",
+    "o": [
+     "रानी",
+     "राजकुमार",
+     "राजकुमारी",
+     "मंत्री"
+    ],
+    "a": 0,
+    "why": "राजा पुल्लिंग है और इसका स्त्रीलिंग रानी होता है।"
+   },
+   {
+    "q": "'बड़ा' का विलोम शब्द चुनिए।",
+    "o": [
+     "लंबा",
+     "मोटा",
+     "छोटा",
+     "ऊँचा"
+    ],
+    "a": 2,
+    "why": "बड़ा का उल्टा शब्द छोटा होता है।"
+   },
+   {
+    "q": "इनमें से क्रिया (काम वाला शब्द) कौन-सा है?",
+    "o": [
+     "पेंसिल",
+     "पढ़ना",
+     "हरा",
+     "मैं"
+    ],
+    "a": 1,
+    "why": "पढ़ना एक काम का नाम है, इसलिए यह क्रिया है।"
+   },
+   {
+    "q": "'तारा' का बहुवचन क्या होगा?",
+    "o": [
+     "तारी",
+     "ताराएं",
+     "तारों",
+     "तारे"
+    ],
+    "a": 3,
+    "why": "आसमान में एक तारा होता है और अनेक तारे होते हैं।"
+   },
+   {
+    "q": "'पानी' का पर्यायवाची शब्द कौन-सा है?",
+    "o": [
+     "जल",
+     "आग",
+     "हवा",
+     "मिट्टी"
+    ],
+    "a": 0,
+    "why": "पानी को हम जल भी कहते हैं।"
+   },
+   {
+    "q": "'मोर' का स्त्रीलिंग क्या होता है?",
+    "o": [
+     "मोरी",
+     "मोरियाँ",
+     "मोरनी",
+     "मोरिका"
+    ],
+    "a": 2,
+    "why": "मोर पुल्लिंग है और इसका स्त्रीलिंग मोरनी है।"
+   },
+   {
+    "q": "इनमें से सर्वनाम शब्द कौन-सा है?",
+    "o": [
+     "कुर्सी",
+     "वह",
+     "मीठा",
+     "खेलना"
+    ],
+    "a": 1,
+    "why": "वह शब्द किसी नाम की जगह इस्तेमाल होता है।"
+   },
+   {
+    "q": "इनमें से सही वर्तनी कौन-सी है?",
+    "o": [
+     "स्कुल",
+     "सकूल",
+     "इसकूल",
+     "स्कूल"
+    ],
+    "a": 3,
+    "why": "सही शब्द में आधा स और बड़े ऊ की मात्रा होती है: स्कूल।"
+   }
+  ],
+  "maths": [
+   {
+    "q": "What is the place value of 5 in 352?",
+    "o": [
+     "5",
+     "50",
+     "500",
+     "35"
+    ],
+    "a": 1,
+    "why": "The digit 5 is in the tens place, so its value is 50."
+   },
+   {
+    "q": "What is 47 + 25?",
+    "o": [
+     "62",
+     "68",
+     "72",
+     "74"
+    ],
+    "a": 2,
+    "why": "7 + 5 is 12, carry 1 to tens: 4 + 2 + 1 gives 7, so 72."
+   },
+   {
+    "q": "What is 80 - 34?",
+    "o": [
+     "46",
+     "54",
+     "44",
+     "56"
+    ],
+    "a": 0,
+    "why": "Take away 30 from 80 to get 50, then take away 4 to get 46."
+   },
+   {
+    "q": "What is 6 x 7?",
+    "o": [
+     "36",
+     "48",
+     "40",
+     "42"
+    ],
+    "a": 3,
+    "why": "Six groups of seven add up to 42."
+   },
+   {
+    "q": "What is 36 / 4?",
+    "o": [
+     "8",
+     "9",
+     "7",
+     "6"
+    ],
+    "a": 1,
+    "why": "Since 4 x 9 is 36, dividing 36 by 4 gives 9."
+   },
+   {
+    "q": "How many sides does a triangle have?",
+    "o": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "a": 0,
+    "why": "Tri means three, so a triangle always has three sides."
+   },
+   {
+    "q": "How many minutes are there in 1 hour?",
+    "o": [
+     "30",
+     "100",
+     "60",
+     "24"
+    ],
+    "a": 2,
+    "why": "The minute hand goes once around the clock in 60 minutes."
+   },
+   {
+    "q": "How many paise make 1 rupee?",
+    "o": [
+     "10",
+     "50",
+     "60",
+     "100"
+    ],
+    "a": 3,
+    "why": "One hundred paise are equal to one rupee."
+   },
+   {
+    "q": "How many centimetres are in 1 metre?",
+    "o": [
+     "100",
+     "10",
+     "1000",
+     "50"
+    ],
+    "a": 0,
+    "why": "Centi means hundred, so 1 metre has 100 centimetres."
+   },
+   {
+    "q": "What is half of 18?",
+    "o": [
+     "8",
+     "9",
+     "10",
+     "6"
+    ],
+    "a": 1,
+    "why": "Sharing 18 equally into two groups gives 9 in each."
+   },
+   {
+    "q": "Complete the pattern: 5, 10, 15, 20, ___",
+    "o": [
+     "22",
+     "30",
+     "24",
+     "25"
+    ],
+    "a": 3,
+    "why": "Each number jumps forward by 5, so after 20 comes 25."
+   },
+   {
+    "q": "Which is the largest 3-digit number?",
+    "o": [
+     "100",
+     "990",
+     "999",
+     "909"
+    ],
+    "a": 2,
+    "why": "After 999 comes 1000, which has 4 digits."
+   }
+  ],
+  "evs": [
+   {
+    "q": "Which part of a plant makes food?",
+    "o": [
+     "Root",
+     "Stem",
+     "Leaf",
+     "Flower"
+    ],
+    "a": 2,
+    "why": "Green leaves use sunlight, air, and water to make food."
+   },
+   {
+    "q": "Which animal gives us wool?",
+    "o": [
+     "Sheep",
+     "Cow",
+     "Hen",
+     "Duck"
+    ],
+    "a": 0,
+    "why": "Sheep have thick soft fleece that we turn into woollen sweaters."
+   },
+   {
+    "q": "Which sense organ helps us smell flowers?",
+    "o": [
+     "Eyes",
+     "Nose",
+     "Ears",
+     "Skin"
+    ],
+    "a": 1,
+    "why": "Our nose catches smells from the air around us."
+   },
+   {
+    "q": "What is the main source of water on Earth?",
+    "o": [
+     "Well",
+     "Tap",
+     "Tank",
+     "Rain"
+    ],
+    "a": 3,
+    "why": "Rain fills our rivers, lakes, ponds, and underground water."
+   },
+   {
+    "q": "What is a house made of ice blocks called?",
+    "o": [
+     "Tent",
+     "Igloo",
+     "Hut",
+     "Caravan"
+    ],
+    "a": 1,
+    "why": "In very cold snowy places, people build dome houses called igloos."
+   },
+   {
+    "q": "Which food gives us energy to run and play?",
+    "o": [
+     "Rice and wheat",
+     "Salt",
+     "Water",
+     "Pepper"
+    ],
+    "a": 0,
+    "why": "Rice, wheat, and potatoes are energy-giving foods."
+   },
+   {
+    "q": "Which vehicle runs on railway tracks?",
+    "o": [
+     "Bus",
+     "Aeroplane",
+     "Train",
+     "Boat"
+    ],
+    "a": 2,
+    "why": "Trains have special wheels made to run on metal tracks."
+   },
+   {
+    "q": "In which direction does the sun rise?",
+    "o": [
+     "West",
+     "North",
+     "South",
+     "East"
+    ],
+    "a": 3,
+    "why": "Every morning, the sun always appears in the east."
+   },
+   {
+    "q": "Which plant has thorns and grows in the desert?",
+    "o": [
+     "Lotus",
+     "Cactus",
+     "Mango",
+     "Mint"
+    ],
+    "a": 1,
+    "why": "A cactus stores water in its thick stem to survive dry deserts."
+   },
+   {
+    "q": "Which pet animal is known for guarding our home?",
+    "o": [
+     "Dog",
+     "Fish",
+     "Parrot",
+     "Rabbit"
+    ],
+    "a": 0,
+    "why": "Dogs have sharp ears and bark loudly to warn us."
+   },
+   {
+    "q": "In which season do we wear raincoats and carry umbrellas?",
+    "o": [
+     "Summer",
+     "Winter",
+     "Monsoon",
+     "Spring"
+    ],
+    "a": 2,
+    "why": "Monsoon is the rainy season, so we need protection from rain."
+   },
+   {
+    "q": "Which of these animals lays eggs?",
+    "o": [
+     "Cow",
+     "Cat",
+     "Goat",
+     "Hen"
+    ],
+    "a": 3,
+    "why": "Birds like hens lay eggs instead of giving birth to babies."
+   }
+  ],
+  "computer": [
+   {
+    "q": "Which part is called the brain of the computer?",
+    "o": [
+     "Monitor",
+     "CPU",
+     "Mouse",
+     "Keyboard"
+    ],
+    "a": 1,
+    "why": "The CPU does all the thinking and solving inside a computer."
+   },
+   {
+    "q": "Which part looks like a TV screen?",
+    "o": [
+     "Monitor",
+     "Scanner",
+     "Printer",
+     "Speaker"
+    ],
+    "a": 0,
+    "why": "The monitor displays pictures, videos, and words for us to see."
+   },
+   {
+    "q": "Which device is used to type letters and numbers?",
+    "o": [
+     "Mouse",
+     "Speaker",
+     "Keyboard",
+     "Headphone"
+    ],
+    "a": 2,
+    "why": "A keyboard has letter and number keys for typing."
+   },
+   {
+    "q": "Which is the longest key on the keyboard?",
+    "o": [
+     "Enter",
+     "Shift",
+     "Ctrl",
+     "Spacebar"
+    ],
+    "a": 3,
+    "why": "The spacebar sits at the bottom and puts a space between words."
+   },
+   {
+    "q": "Which device prints your drawing on paper?",
+    "o": [
+     "Monitor",
+     "Mouse",
+     "Printer",
+     "CPU"
+    ],
+    "a": 2,
+    "why": "A printer puts whatever is on screen onto a real sheet of paper."
+   },
+   {
+    "q": "Which key moves the cursor to the next line?",
+    "o": [
+     "Spacebar",
+     "Enter",
+     "Backspace",
+     "Esc"
+    ],
+    "a": 1,
+    "why": "Pressing Enter starts a brand new line below."
+   },
+   {
+    "q": "Which key erases the letter to the left of the cursor?",
+    "o": [
+     "Backspace",
+     "Shift",
+     "Enter",
+     "Tab"
+    ],
+    "a": 0,
+    "why": "Backspace works like a little eraser moving backward."
+   },
+   {
+    "q": "Which device lets us hear music and sounds?",
+    "o": [
+     "Keyboard",
+     "Scanner",
+     "Webcam",
+     "Speakers"
+    ],
+    "a": 3,
+    "why": "Speakers turn computer signals into sounds we can hear."
+   },
+   {
+    "q": "What is the small moving arrow on the screen called?",
+    "o": [
+     "Button",
+     "Pointer",
+     "Cable",
+     "Folder"
+    ],
+    "a": 1,
+    "why": "The pointer follows your hand as you move the mouse."
+   },
+   {
+    "q": "What does PC stand for?",
+    "o": [
+     "Personal Computer",
+     "Paper Copy",
+     "Play Console",
+     "Power Cable"
+    ],
+    "a": 0,
+    "why": "A PC is a Personal Computer made for one user at a time."
+   },
+   {
+    "q": "Which key do you hold to type one capital letter?",
+    "o": [
+     "Enter",
+     "Spacebar",
+     "Shift",
+     "Backspace"
+    ],
+    "a": 2,
+    "why": "Holding Shift while pressing a letter makes it uppercase."
+   },
+   {
+    "q": "What is the first screen you see after turning on a computer?",
+    "o": [
+     "Keyboard",
+     "Printer",
+     "Folder",
+     "Desktop"
+    ],
+    "a": 3,
+    "why": "The desktop holds icons and is where we start working."
+   }
+  ],
+  "art": [
+   {
+    "q": "Which three are the primary colours?",
+    "o": [
+     "Red, yellow, blue",
+     "Green, orange, purple",
+     "Black, white, grey",
+     "Pink, brown, gold"
+    ],
+    "a": 0,
+    "why": "You cannot mix other colours to make red, yellow, or blue."
+   },
+   {
+    "q": "What colour do you get by mixing red and yellow?",
+    "o": [
+     "Green",
+     "Purple",
+     "Orange",
+     "Brown"
+    ],
+    "a": 2,
+    "why": "Red and yellow mix together to make bright orange."
+   },
+   {
+    "q": "What colour do you get by mixing blue and yellow?",
+    "o": [
+     "Orange",
+     "Green",
+     "Pink",
+     "Purple"
+    ],
+    "a": 1,
+    "why": "Blue and yellow combine to make leafy green."
+   },
+   {
+    "q": "What colour do you get by mixing red and blue?",
+    "o": [
+     "Green",
+     "Orange",
+     "Yellow",
+     "Purple"
+    ],
+    "a": 3,
+    "why": "Red and blue mix nicely to give us purple."
+   },
+   {
+    "q": "What is the art of folding paper into shapes called?",
+    "o": [
+     "Pottery",
+     "Origami",
+     "Weaving",
+     "Carving"
+    ],
+    "a": 1,
+    "why": "Origami turns a flat sheet of paper into boats, birds, and hats."
+   },
+   {
+    "q": "Which colour is made by mixing black and white?",
+    "o": [
+     "Grey",
+     "Pink",
+     "Brown",
+     "Blue"
+    ],
+    "a": 0,
+    "why": "Black and white mix into shades of grey."
+   },
+   {
+    "q": "What is the colourful floor pattern made during festivals called?",
+    "o": [
+     "Poster",
+     "Bookmark",
+     "Rangoli",
+     "Mask"
+    ],
+    "a": 2,
+    "why": "Rangoli is drawn on the floor using bright powders or flowers."
+   },
+   {
+    "q": "What do you use to rub out a pencil mistake?",
+    "o": [
+     "Sharpener",
+     "Ruler",
+     "Brush",
+     "Eraser"
+    ],
+    "a": 3,
+    "why": "An eraser cleans pencil lines gently off the paper."
+   },
+   {
+    "q": "Which colour is usually used to paint the clear sky?",
+    "o": [
+     "Red",
+     "Yellow",
+     "Blue",
+     "Green"
+    ],
+    "a": 2,
+    "why": "A clear daytime sky looks bright blue."
+   },
+   {
+    "q": "Red, orange, and yellow are known as what?",
+    "o": [
+     "Warm colours",
+     "Cool colours",
+     "Dark colours",
+     "Night colours"
+    ],
+    "a": 0,
+    "why": "They remind us of sunshine and fire, so they feel warm."
+   },
+   {
+    "q": "How many colours are in a rainbow?",
+    "o": [
+     "5",
+     "7",
+     "6",
+     "8"
+    ],
+    "a": 1,
+    "why": "A rainbow has 7 colours: VIBGYOR."
+   },
+   {
+    "q": "What is the flat board used to hold and mix paints called?",
+    "o": [
+     "Ruler",
+     "Canvas",
+     "Crayon",
+     "Palette"
+    ],
+    "a": 3,
+    "why": "Painters mix their colours on a palette before painting."
+   }
+  ],
+  "gk": [
+   {
+    "q": "Which is the national bird of India?",
+    "o": [
+     "Parrot",
+     "Peacock",
+     "Crow",
+     "Sparrow"
+    ],
+    "a": 1,
+    "why": "The colourful peacock is the national bird of India."
+   },
+   {
+    "q": "Which is the national animal of India?",
+    "o": [
+     "Tiger",
+     "Lion",
+     "Elephant",
+     "Deer"
+    ],
+    "a": 0,
+    "why": "The Royal Bengal Tiger is the national animal of India."
+   },
+   {
+    "q": "Which is the national flower of India?",
+    "o": [
+     "Rose",
+     "Sunflower",
+     "Lotus",
+     "Marigold"
+    ],
+    "a": 2,
+    "why": "The lotus grows in water and is India's national flower."
+   },
+   {
+    "q": "What is the capital city of India?",
+    "o": [
+     "Mumbai",
+     "Kolkata",
+     "Chennai",
+     "New Delhi"
+    ],
+    "a": 3,
+    "why": "New Delhi is the capital city of our country."
+   },
+   {
+    "q": "Which festival is called the festival of lights?",
+    "o": [
+     "Diwali",
+     "Holi",
+     "Pongal",
+     "Bihu"
+    ],
+    "a": 0,
+    "why": "People light diyas and lamps to celebrate Diwali."
+   },
+   {
+    "q": "Which festival is called the festival of colours?",
+    "o": [
+     "Diwali",
+     "Onam",
+     "Holi",
+     "Lohri"
+    ],
+    "a": 2,
+    "why": "People play with gulal and water colours during Holi."
+   },
+   {
+    "q": "How many main colour bands are in the Indian National Flag?",
+    "o": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "a": 1,
+    "why": "The Tiranga has three bands: saffron, white, and green."
+   },
+   {
+    "q": "How many spokes are in the Ashoka Chakra?",
+    "o": [
+     "12",
+     "16",
+     "20",
+     "24"
+    ],
+    "a": 3,
+    "why": "The blue wheel in the middle of our flag has 24 spokes."
+   },
+   {
+    "q": "Which planet is closest to the Sun?",
+    "o": [
+     "Earth",
+     "Mercury",
+     "Mars",
+     "Venus"
+    ],
+    "a": 1,
+    "why": "Mercury is the very first planet nearest to the Sun."
+   },
+   {
+    "q": "How many days are there in a normal year?",
+    "o": [
+     "365",
+     "360",
+     "366",
+     "300"
+    ],
+    "a": 0,
+    "why": "A normal year has 365 days, and a leap year has 366."
+   },
+   {
+    "q": "Which is the largest continent in the world?",
+    "o": [
+     "Africa",
+     "Europe",
+     "Asia",
+     "Australia"
+    ],
+    "a": 2,
+    "why": "Asia is the biggest continent, and India is in Asia."
+   },
+   {
+    "q": "Which is the national tree of India?",
+    "o": [
+     "Neem tree",
+     "Mango tree",
+     "Coconut tree",
+     "Banyan tree"
+    ],
+    "a": 3,
+    "why": "The huge shady banyan tree is the national tree of India."
+   }
+  ],
+  "pe": [
+   {
+    "q": "Why should we do a warm-up before playing?",
+    "o": [
+     "To feel sleepy",
+     "To waste time",
+     "To prevent injuries",
+     "To get thirsty"
+    ],
+    "a": 2,
+    "why": "Warm-up gets our muscles ready so we do not get hurt."
+   },
+   {
+    "q": "How many players are on the field for one cricket team?",
+    "o": [
+     "11",
+     "7",
+     "9",
+     "5"
+    ],
+    "a": 0,
+    "why": "A full cricket team has 11 players."
+   },
+   {
+    "q": "Which game uses a shuttlecock and rackets?",
+    "o": [
+     "Football",
+     "Badminton",
+     "Cricket",
+     "Hockey"
+    ],
+    "a": 1,
+    "why": "In badminton, players hit a feathery shuttlecock over a net."
+   },
+   {
+    "q": "What should we drink during hot PT class?",
+    "o": [
+     "Salty water",
+     "Soap water",
+     "Hot soup",
+     "Clean water"
+    ],
+    "a": 3,
+    "why": "Clean drinking water keeps us fresh and hydrated."
+   },
+   {
+    "q": "Which body part is mainly used to kick a football?",
+    "o": [
+     "Hand",
+     "Foot",
+     "Elbow",
+     "Nose"
+    ],
+    "a": 1,
+    "why": "In football, players pass and score using their feet."
+   },
+   {
+    "q": "In which Indian tag game do players sit in a row facing opposite sides?",
+    "o": [
+     "Kho-Kho",
+     "Carrom",
+     "Ludo",
+     "Chess"
+    ],
+    "a": 0,
+    "why": "In Kho-Kho, seated players alternate facing left and right."
+   },
+   {
+    "q": "How many stumps stand at one end of a cricket pitch?",
+    "o": [
+     "2",
+     "4",
+     "3",
+     "5"
+    ],
+    "a": 2,
+    "why": "There are 3 wooden stumps with 2 small bails on top."
+   },
+   {
+    "q": "What should you say to the other team after losing a match?",
+    "o": [
+     "You cheated",
+     "Never again",
+     "Go away",
+     "Well played"
+    ],
+    "a": 3,
+    "why": "Saying well played shows good sportsmanship and kindness."
+   },
+   {
+    "q": "Which exercise helps make our body flexible?",
+    "o": [
+     "Stretching",
+     "Sleeping",
+     "Watching TV",
+     "Reading"
+    ],
+    "a": 0,
+    "why": "Gentle stretching helps muscles bend easily without pain."
+   },
+   {
+    "q": "What helps keep our bones strong?",
+    "o": [
+     "Only candy",
+     "Playing and milk",
+     "No sleep",
+     "Skipping breakfast"
+    ],
+    "a": 1,
+    "why": "Active play and calcium-rich foods like milk build strong bones."
+   },
+   {
+    "q": "Which game asks a raider to hold breath while chanting the game's name?",
+    "o": [
+     "Badminton",
+     "Skipping",
+     "Kabaddi",
+     "Tennis"
+    ],
+    "a": 2,
+    "why": "In kabaddi, the raider must keep chanting without breathing in."
+   },
+   {
+    "q": "What is the best sitting posture at your school desk?",
+    "o": [
+     "Lying flat",
+     "Slouching down",
+     "Standing on chair",
+     "Back straight"
+    ],
+    "a": 3,
+    "why": "Sitting with your back straight protects your spine."
+   }
+  ]
+ },
+ "doubts": {
+  "english": [
+   {
+    "q": "Why does 'knife' have a silent k at the start?",
+    "a": "Long ago people actually said the 'k' sound! Over time, English became faster to speak, so the 'k' grew quiet, even though we kept it in the spelling."
+   },
+   {
+    "q": "If one tooth is tooth, why is two not tooths?",
+    "a": "Some old English words change their middle vowel instead of adding 's'. That is why tooth becomes teeth, foot becomes feet, and goose becomes geese!"
+   },
+   {
+    "q": "When should I use 'a' and when should I use 'an'?",
+    "a": "Listen to the first sound of the word. Use 'an' before vowel sounds like a, e, i, o, u, as in an apple. Use 'a' before other sounds, like a bat."
+   },
+   {
+    "q": "Why do we need capital letters at the start of sentences?",
+    "a": "Capital letters act like tiny signposts for your eyes. They show where a new thought begins and make names of people, days, and places stand out clearly."
+   },
+   {
+    "q": "Is 'you' used for one friend or many friends?",
+    "a": "Clever question! 'You' works for both one person and a whole classroom. It is like a polite magic word that fits everyone you are talking to."
+   }
+  ],
+  "hindi": [
+   {
+    "q": "हमें छोटी 'इ' और बड़ी 'ई' की मात्रा में फर्क कैसे याद रहेगा?",
+    "a": "बोलकर देखो। छोटी 'इ' जल्दी बोली जाती है, जैसे 'दिन'। बड़ी 'ई' थोड़ी खींचकर बोली जाती है, जैसे 'दीन'।"
+   },
+   {
+    "q": "वाक्य के अंत में डंडा (।) क्यों लगाते हैं?",
+    "a": "उस डंडे को पूर्णविराम कहते हैं। यह हमें बताता है कि एक बात पूरी हो गई है और अब थोड़ी देर रुकना है।"
+   },
+   {
+    "q": "'संज्ञा' और 'सर्वनाम' में क्या अंतर है?",
+    "a": "किसी भी नाम को संज्ञा कहते हैं, जैसे बस्ता या फूल। उसी नाम की जगह 'वह' या 'यह' लिख दें, तो वह सर्वनाम बन जाता है।"
+   },
+   {
+    "q": "चंद्रबिंदु (ँ) और बिंदु (ं) एक जैसे हैं या अलग?",
+    "a": "दोनों अलग हैं। चंद्रबिंदु नाक और मुँह दोनों से हल्का बोला जाता है, जैसे 'चाँद'। बिंदु की आवाज़ ज़्यादातर नाक से आती है, जैसे 'पतंग'।"
+   },
+   {
+    "q": "क्या हर शब्द का विलोम शब्द होता है?",
+    "a": "नहीं। जैसे दिन का रात और ऊपर का नीचे होता है, पर किताब या मेज़ जैसी चीज़ों का कोई उल्टा शब्द नहीं होता।"
+   }
+  ],
+  "maths": [
+   {
+    "q": "Why does any number multiplied by zero become zero?",
+    "a": "Imagine having 5 empty lunchboxes with zero laddoos inside each box. How many laddoos do you have in total? Zero! Nothing times anything stays nothing."
+   },
+   {
+    "q": "Why do we carry over a number when adding?",
+    "a": "Each column can hold only one digit from 0 to 9. When the ones column reaches 10 or more, we bundle ten ones into 1 ten and send it next door."
+   },
+   {
+    "q": "Is a square also a kind of rectangle?",
+    "a": "Yes! A rectangle has four square corners and opposite sides equal. A square has all four sides equal, so it is a super special type of rectangle."
+   },
+   {
+    "q": "Why is dividing by 2 the same as finding half?",
+    "a": "Dividing by 2 means sharing equally between two people. When you split a chocolate bar into two equal pieces, each person gets exactly half."
+   },
+   {
+    "q": "Which is bigger: one-half or one-quarter?",
+    "a": "One-half is bigger. If you cut one roti into 2 equal pieces, each piece is much bigger than if you cut it into 4 smaller pieces."
+   }
+  ],
+  "evs": [
+   {
+    "q": "If plants cannot walk, how do they eat food?",
+    "a": "Plants are amazing little chefs! Their roots drink water from the soil, and their green leaves mix water, air, and sunlight to cook their own food right where they stand."
+   },
+   {
+    "q": "Where does rainwater go after falling on the ground?",
+    "a": "Some flows into drains, rivers, and lakes, and some soaks deep into the soil to become underground water. On sunny days, some dries up into the sky as vapour."
+   },
+   {
+    "q": "Why do we wear cotton clothes in summer?",
+    "a": "Cotton is light and lets air pass through easily. It also soaks up sweat from our skin, which keeps our body cool on hot sunny days."
+   },
+   {
+    "q": "Why do we need to boil or filter drinking water?",
+    "a": "Water can look crystal clear and still hide tiny germs too small for our eyes. Boiling or filtering removes those germs so our tummy stays healthy."
+   },
+   {
+    "q": "Do trees also breathe like we do?",
+    "a": "Yes! Plants have tiny holes on their leaves to take in and give out air. During the day, they also release fresh oxygen that helps us breathe."
+   }
+  ],
+  "computer": [
+   {
+    "q": "Why is a computer mouse called a mouse?",
+    "a": "Because the first computer mouse was small, round, and had a long wire sticking out the back just like a mouse's tail!"
+   },
+   {
+    "q": "If the monitor is off, is the computer off too?",
+    "a": "Not always! The monitor is only the screen. The real thinking happens inside the CPU box, so it can still be running quietly even if the screen is dark."
+   },
+   {
+    "q": "Why do we have two keys, Backspace and Delete?",
+    "a": "They are a helpful team! Backspace erases letters to the left of the blinking line, while Delete erases letters waiting on the right side."
+   },
+   {
+    "q": "Does a computer get tired if it works all day?",
+    "a": "A computer does not get sleepy like us, but it can get warm from working hard. That is why it has little fans inside to keep it cool."
+   },
+   {
+    "q": "What happens if we turn off the power switch directly?",
+    "a": "We might lose unsaved drawings or homework! Always use the proper Shut Down option so the computer can pack away its files safely first."
+   }
+  ],
+  "art": [
+   {
+    "q": "Why does mixing all my paints together turn into brown?",
+    "a": "When you mix lots of different colours together, they absorb most of the light bouncing back to your eyes, leaving a muddy dark brown colour."
+   },
+   {
+    "q": "Are white and black really colours?",
+    "a": "In painting, white makes colours lighter and black makes them darker. We use them like magic helpers to create soft tints and deep shades."
+   },
+   {
+    "q": "How do I stop my paper from tearing when I paint?",
+    "a": "Use thicker drawing paper and not too much water on your brush. If you dip gently and dab extra water off, the paper stays flat and strong."
+   },
+   {
+    "q": "What makes a colour look warm or cool?",
+    "a": "Red, orange, and yellow remind us of sun and fire, so they feel warm. Blue, green, and purple remind us of water and shade, so they feel cool."
+   },
+   {
+    "q": "Why do artists draw lightly with a pencil first?",
+    "a": "Light lines are easy to erase if you want to move a shape. Once your drawing looks just right, you can outline it neatly with darker lines or colours."
+   }
+  ],
+  "gk": [
+   {
+    "q": "Why do stars twinkle at night but the Sun does not?",
+    "a": "Stars are very far away, so their tiny light wobbles as it travels through Earth's moving air. The Sun is much closer, so its light looks steady."
+   },
+   {
+    "q": "Why do we have leap years with an extra day?",
+    "a": "Earth actually takes 365 days and about 6 hours to go around the Sun. Every 4 years, those extra 6 hours add up to 24 hours, giving us February 29!"
+   },
+   {
+    "q": "Why does the Moon change its shape every night?",
+    "a": "The Moon does not actually change shape. As it travels around Earth, we just see different sunlit parts of its round face each night."
+   },
+   {
+    "q": "What do the colours of the Indian flag stand for?",
+    "a": "Saffron stands for courage, white stands for peace and truth, green stands for growth and nature, and the blue Ashoka Chakra stands for constant progress."
+   },
+   {
+    "q": "Why are rainbows curved like an arch?",
+    "a": "Sunlight bends through tiny round raindrops in the sky to form a full circle of colours. From the ground, we can only see the top half as an arch."
+   }
+  ],
+  "pe": [
+   {
+    "q": "Why does my heart beat fast after running?",
+    "a": "Your muscles work harder when you run and need extra oxygen. Your heart pumps faster like a friendly engine to deliver fresh blood quickly."
+   },
+   {
+    "q": "Why do we sweat during PT class?",
+    "a": "Sweat is your body's built-in air conditioner! As sweat dries on your skin, it carries extra heat away and helps keep you cool."
+   },
+   {
+    "q": "Why should we wear sports shoes on the playground?",
+    "a": "Sports shoes grip the ground well so you do not slip, and their soft soles cushion your feet when you jump or run."
+   },
+   {
+    "q": "Why do we stretch after playing, not only before?",
+    "a": "Gentle cool-down stretches help tired muscles relax slowly. This stops your legs and arms from feeling stiff the next morning."
+   },
+   {
+    "q": "Is playing fairly really as important as winning?",
+    "a": "Even more important! Everyone enjoys the game when we follow the rules and cheer for friends. True champions win with kindness and lose with a smile."
+   }
+  ]
+ },
+ "chat": [
+  "Bro, what is in your tiffin today? Smells super yummy!",
+  "Trade one aloo parantha for my two sweet biscuits?",
+  "My tiffin box lid is stuck tighter than a coconut!",
+  "Hey, save a corner of the last bench for me.",
+  "PT period got cancelled, my shoes are literally crying.",
+  "Did you do the maths homework or only draw stars?",
+  "First bell rang! Run like the school bus is leaving!",
+  "Today I am batting first, no cheating with gully rules.",
+  "If the ball hits the mango tree, it is out!",
+  "Look at those dark clouds, holiday incoming or just puddles?",
+  "My raincoat makes me sound like a giant walking crisp.",
+  "Did your umbrella flip upside down at the gate too?",
+  "I forgot my eraser, can I borrow a tiny bite?",
+  "Shhh, monitor is writing names on the blackboard again!",
+  "I studied chapter two, hope the test is only chapter two.",
+  "Why does the bus always miss my street corner puddle?",
+  "Let us sit near the window so the wind hits us.",
+  "Who sharpened their pencil till it became a tiny baby?",
+  "Maths period feels five hours long when tummy says lunch.",
+  "My mom packed bhindi again, please share one idli.",
+  "Catch practice at recess? I brought the bouncy rubber ball.",
+  "Exam starts tomorrow and my brain just remembered a cartoon.",
+  "My gel pen stopped working right on the neat page.",
+  "Remember to tie your shoelaces before the PT march past.",
+  "That thunder was loud enough to wake up the library.",
+  "We got two minutes left before the teacher walks in!",
+  "Can we sit together in the computer lab today?",
+  "Please let me be the mouse driver for five minutes.",
+  "I lost my scale inside my bottomless school bag.",
+  "Wait, you finished the whole art page already? So neat!",
+  "In cricket today, hitting the wall directly counts as six.",
+  "My lunch spoon went missing, guess fingers are officially promoted.",
+  "Monsoon mud turned my white PT shoes into chocolate cake.",
+  "Pass me the sharpener with the little box, not messy.",
+  "Good luck for the spelling test, do not forget 'friend'!",
+  "That wind blew my worksheet right under the front desk.",
+  "Bus conductor uncle smiled today, must be a lucky Friday.",
+  "Did you hear the bell? No, that was just my tummy.",
+  "After exams, I am sleeping for three hundred years straight.",
+  "Let us play Kho-Kho before the recess bell steals our fun!"
+ ],
+ "hit": [
+  "Hey! My haircut just went boing!",
+  "Ouch! Was that a flying chapati?",
+  "Bonk! Who sent a paper spaceship?",
+  "Whoa, my notebook just dodged that!",
+  "Hey, gentle! I am not a cricket ball.",
+  "Boop! Direct hit on my daydream.",
+  "Aiyo! That tickled my ear!",
+  "Hey, save that aim for PT class!",
+  "Oof! My spectacles almost jumped off!",
+  "Careful, my pencil box felt that quake!",
+  "Haha, nice shot, but my hair disagrees.",
+  "Hey, no pillow-soft bonks during maths!",
+  "Ouchie! That bounced right off my nose.",
+  "Whoa! Incoming paper meteor alert!",
+  "Hey! My eraser nearly fell into orbit."
+ ],
+ "teacherCatch": [
+  "Aha! Caught red-handed with a paper rocket. Back to your seat, pilot!",
+  "Eyes on the blackboard, please, not on your friend's tiffin box!",
+  "Oh ho! Are we studying science or running a secret comedy show?",
+  "Put that comic inside your bag before it learns Class 3 tables!",
+  "I have eyes at the back of my head too. Sit straight, everyone!",
+  "Nice try, detective! Now solve question four before recess bell rings.",
+  "Talking during quiet reading? Let us turn down the volume knob, please.",
+  "Who turned the last bench into a cricket stadium? Bats down, books up!",
+  "Passing chits like a postman? Hand it here and open page twelve.",
+  "Smiling at the ceiling will not finish your Hindi homework, dear.",
+  "Hold on! That paper ball belongs in the dustbin, not on someone's head.",
+  "Whoa there, little kangaroo! Walk calmly in the classroom, no hopping.",
+  "Did I hear giggling from row three? Share the joke after we finish!",
+  "Sneaking a biscuit before lunch? Zip the tiffin, recess is almost here.",
+  "Catch me nodding? No, I caught you doodling! Back to the worksheet, please."
+ ],
+ "sorry": [
+  "No problem at all, we are still best friends!",
+  "It is okay, just do not aim at my tiffin!",
+  "Apology accepted! Let us share recess games later.",
+  "All good! Just promise you will pass the ball nicely.",
+  "No worries, happens to me every single Monday!",
+  "Forgiven! Now save me a seat on the bus.",
+  "Okay okay, high five and we forget about it!",
+  "Do not worry, my hair bounced right back up!",
+  "It is fine! Just help me pick up my pencil.",
+  "Thanks for saying sorry! You are a kind classmate."
+ ]
+}

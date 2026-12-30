@@ -9,6 +9,7 @@ for(const [n,t] of [['kid',k0],['teacher',g.teachers.find(t=>!t.hid)]]){
  await T('close_esc_'+n,()=>{g.talk(t);key('Escape');return g.mode=='play'});await T('close_walk_'+n,()=>{g.talk(t);key('KeyW');return g.mode=='play'})}
 await T('bye_always',()=>{g.talk(k0);const r=!!btn('Bye');g.endDlg();return r});
 await T('sit_from_chat',async()=>{g.setPeriod?.(1);sim(1);g.talk(k0);btn('Sit in class').click();await w(1200);sim(.5);return!!g.P.seat&&g.W.roomAt(g.P)?.id});
+await T('sit_every_period',async()=>{const o=[];for(let i=0;i<9;i++){g.stand();g.setPeriod(i);g.P.x=0;g.P.z=10;g.P.y=0;sim(.1);if(g.cur.k=='home')continue;g.goClass();await w(1100);o.push(g.cur.k+':'+(g.P.seat?g.W.roomAt(g.P)?.id:'NO SEAT'))}g.stand();g.setPeriod(1);g.goClass();await w(1100);return o.join(' ')});
 await T('seat_free',()=>!g.ALL.some(n=>n.seat===g.P.seat));
 await T('stand_btn',()=>{$('bStand').click();return!g.P.seat});
 await T('sit_key_same_room',()=>{key('KeyC');return!!g.P.seat});

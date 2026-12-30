@@ -13,7 +13,7 @@ const LS='rainbow-school-v1';let saved=null;try{saved=JSON.parse(localStorage.ge
 const QL={low:{grass:5000,grassArea:30,dpr:1,sm:1024,ao:0,god:0,tr:.5},med:{grass:16000,grassArea:40,dpr:1.25,sm:2048,ao:0,god:1},high:{grass:34000,grassArea:50,dpr:1.5,sm:2048,ao:1,god:1}};
 const rd=new THREE.WebGLRenderer({canvas:$('c'),antialias:false,powerPreference:'high-performance',stencil:false,depth:false});
 const gpu=(()=>{try{const g=rd.getContext(),e=g.getExtension('WEBGL_debug_renderer_info');return g.getParameter(e?e.UNMASKED_RENDERER_WEBGL:g.RENDERER)}catch{return''}})();
-let ql=qs.get('q')||saved?.ql||(touch||/swiftshader|software|basic/i.test(gpu)?'low':/nvidia|radeon rx|apple m|arc/i.test(gpu)?'high':'med');if(!QL[ql])ql='med';const Q=QL[ql];
+let ql=qs.get('q')||saved?.ql||(touch||/swiftshader|software|basic|intel.*(hd|graphics)/i.test(gpu)&&!/arc/i.test(gpu)?'low':/nvidia|radeon rx|apple m|arc/i.test(gpu)?'high':'med');if(!QL[ql])ql='med';const Q=QL[ql];
 rd.setPixelRatio(Math.min(devicePixelRatio,Q.dpr));rd.shadowMap.enabled=true;rd.shadowMap.type=THREE.PCFShadowMap;rd.toneMapping=THREE.NoToneMapping;
 const scene=new THREE.Scene();scene.fog=new THREE.Fog(0xc9d8dc,70,330);
 const cam=new THREE.PerspectiveCamera(60,1,.08,900);
@@ -291,7 +291,7 @@ function sim(dt){T+=dt;W.wind.value=T;W.pp.value.set(mode=='title'?0:P.x,P.y,mod
  else if(mode=='title')for(const n of ALL)n.c.g.visible=false;
  dogTick(dt);PC.g.position.set(P.x,P.y,P.z);PC.g.rotation.y=P.h;PC.update(dt,T);camera(dt);if(mode!='title')for(const n of ALL)if(!n.hid)n.draw(dt);partTick(dt);guide(dt);light();stk.forEach((m,i)=>{m.rotation.y=T*1.6+i;m.position.y=STK[i][1]+Math.sin(T*2+i)*.06});if(mode!='title')hud(dt)}
 function render(dt){const f=mode=='title'||(mode=='dialog'&&talkN);dofP.enabled=ql!='low'&&!!f;if(f){const t=mode=='title'?PC.g.position:talkN;dof.cocMaterial.worldFocusDistance=cam.position.distanceTo(v1.set(t.x,t.y+1,t.z));dof.cocMaterial.worldFocusRange=mode=='title'?5:3.5}comp.render(dt)}
-let last=performance.now(),fps=60,slow=0;function frame(n){const dt=Math.min(.05,(n-last)/1000);fps=fps*.95+.05*(1000/Math.max(1,n-last));last=n;if(!window.__hold){sim(dt);render(dt)}if(fps<26&&n>9000){if(++slow>150&&rd.getPixelRatio()>.7){rd.setPixelRatio(rd.getPixelRatio()*.8);size();slow=0;if(ao)ao.enabled=false}}else slow=0;requestAnimationFrame(frame)}
+let last=performance.now(),fps=60,slow=0;function frame(n){const dt=Math.min(.05,(n-last)/1000);fps=fps*.95+.05*(1000/Math.max(1,n-last));last=n;if(!window.__hold){sim(dt);render(dt)}if(fps>12&&fps<38&&n>6000){if(++slow>110&&rd.getPixelRatio()>.8){rd.setPixelRatio(rd.getPixelRatio()*.87);size();slow=0;if(ao)ao.enabled=false}}else slow=0;requestAnimationFrame(frame)}
 $('fade').classList.add('off');requestAnimationFrame(frame);
 window.__g={S,P,W,get D(){return D},get time(){return time},set time(v){time=v},get mode(){return mode},get L(){return L},get cr(){return cr},cur,ALL,kids,teachers,amb,foot,bask,dog,K,SP,sit,stand,interact,throwNow,bonk,jump,caught,detain,hitNpc,mischief,sees,talk,answer,setItem,swing,endDay,begin,solve,sim,render,cam,rd,scene,sun,hemi,fps:()=>fps,ql,gpu,get act(){return act},endDlg,closeP,fly,get PC(){return PC},setPeriod,place};
 if(qs.has('tune'))import('lil-gui').then(({GUI})=>{const g=new GUI({title:'Look tuning'});g.add(sun,'intensity',0,8);g.add(hemi,'intensity',0,4).name('sky light');g.add(rd,'toneMappingExposure',.4,2.5);g.add(bloom,'intensity',0,3).name('bloom');g.add(scene.fog,'far',80,800);g.add(scene,'environmentIntensity',0,2)});

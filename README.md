@@ -19,6 +19,10 @@ A free 3D school game that runs in the browser. You are a boy or girl in Class 3
 - Chat, joke, share tiffin, play stone-paper-scissors or play a prank on 14 classmates.
 - Throw paper balls, planes, dusters, water balloons and banana peels. Friends throw back. Teachers chase you.
 - Bat in the cricket nets, score goals, shoot baskets, ride the slide and swings, play the piano, paint, and make a volcano.
+- Close any chat with the Close button, Esc, or by walking away. Press C, or "Sit in class" inside a chat, to go straight to your seat.
+- Raise your hand in class, do homework and give it in, and take a 5-question weekly test on Saturday.
+- Join a house and earn points, ask to be class monitor, lead the assembly, and borrow a library book.
+- Win a race, play catch in the tiffin break, wish the birthday child, return a lost item, and pick up litter.
 - Earn stars for 5 skills, find 7 rainbow stickers, and take home a report card.
 
 ## Controls
@@ -28,10 +32,12 @@ A free 3D school game that runs in the browser. You are a boy or girl in Class 3
 | Move, run, jump | W A S D, Shift, Space | Left stick, push it fully, Jump |
 | Look | Mouse | Drag the screen |
 | Talk, sit, use | E | Do |
+| Close a chat | Close button, Esc, or walk away | Close button |
+| Sit in my class, raise hand, stand up | C, H, Z | Green buttons |
 | Throw | Hold and release left mouse | Hold and release Throw |
 | Bonk or kick the ball | F or right mouse | Bonk |
 | Choose an item | 1 to 5 | Tap it |
-| Timetable, map, skills, notebook, menu | T, M, K, N, P | Buttons |
+| Timetable, map, skills, notebook, school life, menu | T, M, K, N, L, P | Buttons |
 
 If it feels slow, open Menu and choose Fast graphics.
 
@@ -42,7 +48,7 @@ npm install
 node build.mjs
 ```
 
-This writes one offline file, `docs/index.html`. To run the feature checks, start `node tools/serve.mjs`, open `http://127.0.0.1:8124/?q=low`, and run `tools/test.js` in the console. Add `?tune` to the address for a panel that adjusts light and colour.
+This writes one offline file, `docs/index.html`. To run the feature checks, start `node tools/serve.mjs`, open `http://127.0.0.1:8124/?q=low`, and run `tools/test.js` and `tools/test2.js` in the console. Add `?tune` to the address for a panel that adjusts light and colour.
 
 ## Credits
 
